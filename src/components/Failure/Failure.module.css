@@ -1,0 +1,7 @@
+.state {
+    composes: state from '../Feedback.module.css';
+}
+
+.state p {
+    margin: 0;
+}

@@ -1,0 +1,188 @@
+:root {
+    font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+    color: #172f36;
+    background: #f1f5f4;
+    --ink: #172f36;
+    --muted: #52676c;
+    --subtle: #667c80;
+    --line: #dce6e3;
+    --panel: #fff;
+    --wash: #f1f5f4;
+    --brand: #146b5d;
+    --brand-hover: #0e554a;
+    --rail: #122e37;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+select {
+    cursor: pointer;
+}
+
+a {
+    color: var(--brand);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+:focus-visible {
+    outline: 2px solid #278370;
+    outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1 {
+    font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+    line-height: 1.15;
+    letter-spacing: -0.042em;
+    font-weight: 720;
+}
+
+h2 {
+    font-size: 1.1rem;
+    letter-spacing: -0.012em;
+}
+
+h3 {
+    font-size: 1rem;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.65rem;
+}
+
+.page-heading p {
+    margin-top: 0.55rem;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.button {
+    display: inline-flex;
+    gap: 0.55rem;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.55rem;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid transparent;
+    border-radius: 0.45rem;
+    font-size: 0.88rem;
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.button:hover {
+    text-decoration: none;
+}
+
+.primary {
+    background: var(--brand);
+    color: #fff;
+}
+
+.primary:not(:disabled):hover {
+    background: var(--brand-hover);
+}
+
+.secondary {
+    background: #fff;
+    color: var(--ink);
+    border-color: #cfddda;
+}
+
+.secondary:not(:disabled):hover {
+    background: #edf5f2;
+}
+
+.button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.button.icon {
+    min-width: 2.5rem;
+    padding: 0.35rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 2.55rem;
+    padding: 0.52rem 0.68rem;
+    border: 1px solid #c9d8d6;
+    border-radius: 0.4rem;
+    color: var(--ink);
+    background: #fff;
+}
+
+input[aria-invalid='true'],
+textarea[aria-invalid='true'],
+select[aria-invalid='true'] {
+    border-color: #ad413a;
+}
+
+input::placeholder {
+    color: #61777a;
+}
+
+.skip {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 20;
+    clip-path: inset(50%);
+    pointer-events: none;
+    padding: 0.65rem 1rem;
+    background: #fff;
+}
+
+.skip:focus {
+    clip-path: none;
+    pointer-events: auto;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}

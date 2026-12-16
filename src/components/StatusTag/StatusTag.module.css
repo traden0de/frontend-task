@@ -1,0 +1,33 @@
+.tag {
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
+    border-radius: 0.35rem;
+    padding: 0.23rem 0.55rem;
+    font-size: 0.79rem;
+    white-space: nowrap;
+    font-weight: 650;
+}
+
+.tag::before {
+    content: '';
+    width: 0.38rem;
+    height: 0.38rem;
+    background: currentColor;
+    border-radius: 50%;
+}
+
+.active {
+    color: #155e49;
+    background: #e4f2e9;
+}
+
+.review {
+    color: #805718;
+    background: #fcf0d7;
+}
+
+.archived {
+    color: #526671;
+    background: #edf2f4;
+}
